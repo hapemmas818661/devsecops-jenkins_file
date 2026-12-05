@@ -1,6 +1,6 @@
 pipeline {
     agent any
-
+// SIT753 automatic build demonstration
     triggers {
         pollSCM('* * * * *')
     }
